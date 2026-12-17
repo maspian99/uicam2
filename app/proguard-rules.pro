@@ -1,0 +1,3 @@
+-dontwarn androidx.camera.**
+-keep class androidx.camera.core.SurfaceOutput { *; }
+-keep class * implements androidx.camera.core.SurfaceOutput { *; }
